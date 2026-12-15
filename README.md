@@ -126,3 +126,7 @@ docker/airflow/      Airflow image with dbt in its own virtualenv
 python -m venv .venv && .venv/bin/pip install -r requirements-dev.txt
 ruff check . && pytest
 ```
+
+## Team
+
+Built by Reda Jelfa and Marwa Hanini (EIDIA, UEMF). Original repo: https://github.com/HANINIMarwa/streampulse
