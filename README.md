@@ -54,6 +54,10 @@ A Power BI report (5 pages: Overview, Engagement, Content, Revenue & churn, Qual
 
 ![StreamPulse Power BI dashboard: Engagement page](docs/images/engagement.png)
 
+**Content:** titles ranked by watch hours, watch hours by genre, reach vs completion per title
+
+![StreamPulse Power BI dashboard: Content page](docs/images/content.png)
+
 **Revenue & churn:** MRR trend, monthly churn rate, paying users by plan and by country
 
 ![StreamPulse Power BI dashboard: Revenue and churn page](docs/images/revenue-churn.png)

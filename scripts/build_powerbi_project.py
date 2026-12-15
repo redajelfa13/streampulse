@@ -260,9 +260,12 @@ class Visual:
             role: [{"queryRef": f"{self.parse(f)[0]}.{self.parse(f)[1]}"} for f in fields]
             for role, fields in self.roles.items()
         }
-        for fields in projections.values():
-            if fields:
-                fields[0]["active"] = True
+        # "active" marks the current drill level of a chart axis. A table has no drill levels,
+        # and Power BI renders a tableEx with an "active" column as an empty box.
+        if self.vtype != "tableEx":
+            for fields in projections.values():
+                if fields:
+                    fields[0]["active"] = True
         x, y, w, h = self.pos
         single = {"visualType": self.vtype, "projections": projections, "prototypeQuery": proto,
                   "drillFilterOtherVisuals": True}
